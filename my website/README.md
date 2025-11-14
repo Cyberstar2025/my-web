@@ -168,9 +168,9 @@ Copyright © 2025 Rovi Faliyono. All rights reserved.
 ## 👨‍💻 Author
 
 **Rovi Faliyono**
-- Portfolio: [Link Portfolio]
-- Email: [Email]
-- GitHub: [GitHub Username]
+- Portfolio: [\[Link Portfolio\]](https://github.com/Cyberstar2025/my-web.git)
+- Email: cyberstar2023@gmail.com
+- GitHub: Cyberstar2025
 
 ## 📞 Support
 
